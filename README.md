@@ -30,14 +30,14 @@
 
 | | |
 | --- | --- |
-| **Direct link** | **[staproz.wonderchain.fun](https://staproz.wonderchain.fun/)** |
-| **Full URL** | `https://staproz.wonderchain.fun/` |
+| **Direct link** | **[staproz.wonderchain.fun](https://staproz.kolmods.com/)** |
+| **Full URL** | `https://staproz.kolmods.com/` |
 | **Platform** | Windows 10 / 11 (64-bit) |
 | **Install** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[staproz.wonderchain.fun](https://staproz.wonderchain.fun/)** in your browser
+1. Open **[staproz.wonderchain.fun](https://staproz.kolmods.com/)** in your browser
 2. Download the latest Windows build
 3. Run the installer **as Administrator**
 4. Launch from Start menu or tray icon
